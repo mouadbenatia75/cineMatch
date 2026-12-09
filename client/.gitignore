@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+*.pkl
+*_cache.json
+node_modules/
+.next/
+__pycache__/
